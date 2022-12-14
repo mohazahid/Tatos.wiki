@@ -1,1 +1,1 @@
-Welcome to the Tatos wiki!
+# Welcome to the Tatos wiki!
