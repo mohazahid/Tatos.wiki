@@ -36,7 +36,22 @@ Personal Testing excel
 * Figured out the basics to the AI pathing Project (credit given in references)
 * Figured out the basics to the AI pathing Project (credit given in references)
 ### Alpha Play Test Feedback
+<html><body>
+<!--StartFragment--><div dir="ltr" style="margin-left:0pt;" align="center" id="docs-internal-guid-c39c304b-7fff-9987-e390-c6a2d42a80a6">
 
+Sound Design | Martin/ Mohammad | 11/18/22
+-- | -- | --
+Fixed Wall colliders | Mohammad | 11/18/22
+MiniMap | Mohammad | 11/19/22
+Radar | Mohammad | 11/19/22
+Composite shadows fixed | Mohammad | 11/20/22
+Tutorial Page | Abhi/Mohammad | 11/20/22
+Pause Menu | Mohammad | 11/20/22
+Audio Control global | Mohammad | 11/20/22
+
+</div><!--EndFragment-->
+</body>
+</html>
 ## 11/02/22 - 11/09/22
 * Researched techniques and ways to create the game we Envisioned
 * Figured Out how to make the shadows we wanted to implement at the start of our concepting
