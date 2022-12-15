@@ -4,9 +4,7 @@
 * Final Changes to website
 * Setting up Dev Log in Wiki
 * Setting up Reference sheet
-
-
-Creating Website
+* Creating Website
 ## 11/30/22 - 12/07/22
 * Creating Website
 * Final Last Minute Changes
