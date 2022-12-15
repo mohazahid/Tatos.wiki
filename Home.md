@@ -86,6 +86,7 @@ Audio Control global | Mohammad | 11/20/22
 * Enemy is not really that fasts
 * Potato feels empty
 * Can't Really rememberer if I have the lantern
+
 ## 11/09/22 - 11/16/22
 * Major Overhaul to the project began
 * Learned How to get Lighting working with those Shadows
@@ -94,7 +95,6 @@ Audio Control global | Mohammad | 11/20/22
 * Figured out the basics to the AI pathing Project (credit given in references)
 <html><body>
 <!--StartFragment--><div dir="ltr" style="margin-left:0pt;" align="center" id="docs-internal-guid-5d57d9f0-7fff-0ad9-b007-5c1fe6a4ab37">
-
 Action | People | Date Completed
 -- | -- | --
 MapBackground | Mohammad | 11/09/22
@@ -111,27 +111,35 @@ MenuSystem | Mohammad | 11/16/22
 </div><!--EndFragment-->
 </body>
 </html>
+
 ### Alpha Play Test Feedback
 * People Really liked our changes
 * They found the new lighting system really cool
 * They loved the animations on the player
+
 ## 11/02/22 - 11/09/22
 * Researched techniques and ways to create the game we Envisioned
 * Figured Out how to make the shadows we wanted to implement at the start of our concepting
 * Commitment to other classes left little time for the project
+
 ### Digital Prototype 2
 * we skipped presenting as I felt that there were no changes to show
 * Somehow got a 4.33 average
+
 ## 10/26/22 - 11/02/22
 Tried to get a Flashlight working, didn't do so great
+
 ### Digital Prototype
 * We didn't have enough work done to get any good feedback
 * average 4.29
+
 ## 10/19/22 - 10/26/22
 * Created repository and unity project
 * Started on the Prototype for Flashlight
+
 ## 10/12/2022 - 10/19/22
 * Started on brainstorming
+
 ###Conceptual Prototype
 * Presented our Idea to the class
 * People liked the Idea
