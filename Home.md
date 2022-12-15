@@ -77,7 +77,7 @@ Fixed Wall colliders | Mohammad | 11/18/22
 MiniMap | Mohammad | 11/19/22
 Radar | Mohammad | 11/19/22
 Composite shadows fixed | Mohammad | 11/20/22
-Tutorial Page | Abhi/Mohammad | 11/20/22
+Tutorial Page | Abhi | 11/20/22
 Pause Menu | Mohammad | 11/20/22
 Audio Control global | Mohammad | 11/20/22
 </div><!--EndFragment-->
