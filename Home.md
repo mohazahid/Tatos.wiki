@@ -9,6 +9,8 @@
 * Creating Website
 * Final Last Minute Changes
 * Trailer Completed
+* Fixing up errors from personal final play test for final test
+* Getting a presentation ready for final Game Presentation
 * Bug Fixing
 
 <html><body>
@@ -21,16 +23,18 @@ Sprintbar cooldown fixes | Mohammad | 12/3/22
 CoolDown Lantern | Mohammad | 11/30/22
 Updated tutorial | Mohammad | 12/3/22
 Updated Pause menu | Mohammad | 12/3/22
-
 </div><!--EndFragment-->
 </body>
 </html>
 
+### Final Play Testing
+* not much advice given as our play testers from the personal play test were very thorough
 ## 11/23/22 - 11/30/22
 * Final Play testing Personal
 * Getting Feedback and Reviewing Changes
-* Fixing up errors
-* In Class Play Testing
+* Fixing Beta Feedback
+* Fixing up Huge infinite Audio Error 
+* Postmortem done
 
 <html><body>
 <!--StartFragment--><div dir="ltr" style="margin-left:0pt;" align="center" id="docs-internal-guid-8b0432fb-7fff-2df8-d66f-ca861585c89e">
@@ -44,17 +48,19 @@ SFX Audio to potato picking up. | Mohammad | 11/23/22
 Updated Radar | Mohammad | 11/23/22
 </div><!--EndFragment-->
 </body>
-</html>https://github.com/mohazahid/Tatos/wiki/Home/_history
+</html>
 
 Personal Testing excel
 [The Link To Our Feedback](https://docs.google.com/spreadsheets/d/1kDixldAPFwcWg6qYOiLp6_OurUhc-2bbtQRBFyhemEo/edit?usp=sharing "Link To feedback")
-
-### Personal/In Class Final Play Testing Feedback
-
+### Personal Final Play Testing Feedback
+* We got a lot of good advice from our 19 play testers, the main being visual UI bugs and overall glitchy nature of the pause menu.
+* Sprint Bar was broken this was from a merge error
+* Enemy could go through top parts of trees, but you couldn't
+* People didn't understand the quit button
 
 ## 11/16/22 - 11/23/22
-We Really Focused on fixing our errors from the alpha and adding music to the game and SFX.
-We Added A radar because of the previous difficulty
+* We Really Focused on fixing our errors from the alpha and adding music to the game and SFX.
+* We Added A radar because of the previous difficulty
 
 <html><body>
 <!--StartFragment--><div dir="ltr" style="margin-left:0pt;" align="center" id="docs-internal-guid-4f1b9635-7fff-d10f-ea9d-b27b2eba330c">
