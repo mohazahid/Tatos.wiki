@@ -2,7 +2,8 @@
 
 Final Changes to website
 ## 12/07/22 - Turn In
-Setting up Dev Log in Wiki
+1. Final Changes to website
+2. Setting up Dev Log in Wiki
 Creating Website
 ## 11/30/22 - 12/07/22
 Final Last Minute Changes
