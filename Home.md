@@ -89,8 +89,8 @@ PlayerAnimationDesign | Mohammad | 11/10/22
 Enemy Sprite/Animation | Mohammad | 11/13/22
 Enemy Script(updated) | Mohammad | 11/16/22
 AstarPathing | Mohammad | 11/14/22
-TileMapSetup | Mohammad | 11/12/22
-MapDesign(Updated) | Mohammad/Abhi | 11/16/22
+TileMapSetup | Abhi | 11/12/22
+MapDesign(Updated) | Abhi | 11/16/22
 MenuSystem | Mohammad | 11/16/22
 
 </div><!--EndFragment-->
