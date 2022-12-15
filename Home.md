@@ -74,7 +74,6 @@ Composite shadows fixed | Mohammad | 11/20/22
 Tutorial Page | Abhi/Mohammad | 11/20/22
 Pause Menu | Mohammad | 11/20/22
 Audio Control global | Mohammad | 11/20/22
-
 </div><!--EndFragment-->
 </body>
 </html>
@@ -106,7 +105,6 @@ AstarPathing | Mohammad | 11/14/22
 TileMapSetup | Abhi | 11/12/22
 MapDesign(Updated) | Abhi | 11/16/22
 MenuSystem | Mohammad | 11/16/22
-
 </div><!--EndFragment-->
 </body>
 </html>
@@ -139,7 +137,7 @@ Tried to get a Flashlight working, didn't do so great
 ## 10/12/2022 - 10/19/22
 * Started on brainstorming
 
-###Conceptual Prototype
+### Conceptual Prototype
 * Presented our Idea to the class
 * People liked the Idea
 * Average 4.29
