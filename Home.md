@@ -23,8 +23,9 @@ Personal Testing excel
 <html><body>
 <!--StartFragment--><div dir="ltr" style="margin-left:0pt;" align="center" id="docs-internal-guid-8b0432fb-7fff-2df8-d66f-ca861585c89e">
 
-Stamina Bar UI | Mohammad | 11/30/22
+Action | People | Date Completed
 -- | -- | --
+Stamina Bar UI | Mohammad | 11/30/22
 Sprintbar cooldown fixes | Mohammad | 12/3/22
 CoolDown Lantern | Mohammad | 11/30/22
 Updated tutorial | Mohammad | 12/3/22
@@ -42,23 +43,30 @@ Updated Radar | Mohammad | 11/23/22
 </html>
 
 ## 11/16/22 - 11/23/22
-* Tile Map Revamp updated the entire game's design using tile maps and renderers
-* Found a great free asset that we are allowed to use to help start building our world even more after the alpha (credit given in references)
-### Beta Play Test Feedback
+We Really Focused on fixing our errors from the alpha and adding music to the game and SFX.
+We Added A radar because of the previous difficulty
 <html><body>
-<!--StartFragment--><div dir="ltr" style="margin-left:0pt;" align="center" id="docs-internal-guid-98f78cce-7fff-2e22-48bd-19399a654a57">
-
-Fixing WebGL error | Mohammad | 11/22/22
+<!--StartFragment--><div dir="ltr" style="margin-left:0pt;" align="center" id="docs-internal-guid-3b13ac4e-7fff-8aad-4436-6b23960b4cae">
+Action | People | Date Completed
 -- | -- | --
-Refactor code to fix error | Mohammad | 11/22/22
-Fixed Enemy speed changer script | Mohammad | 11/23/22
-SFX Audio to potato picking up. | Mohammad | 11/23/22
-Updated Radar | Mohammad | 11/23/22
+Sound Design | Martin/ Mohammad | 11/18/22
+Fixed Wall colliders | Mohammad | 11/18/22
+MiniMap | Mohammad | 11/19/22
+Radar | Mohammad | 11/19/22
+Composite shadows fixed | Mohammad | 11/20/22
+Tutorial Page | Abhi/Mohammad | 11/20/22
+Pause Menu | Mohammad | 11/20/22
+Audio Control global | Mohammad | 11/20/22
 
 </div><!--EndFragment-->
 </body>
 </html>
-
+### Beta Play Test Feedback
+* Fix WebGL Error
+* Radar is too easy feels robotic
+* Enemy is not really that fasts
+* Potato feels empty
+* Can't Really rememberer if I have the lantern
 ## 11/09/22 - 11/16/22
 * Major Overhaul to the project began
 * Learned How to get Lighting working with those Shadows
@@ -70,7 +78,6 @@ Updated Radar | Mohammad | 11/23/22
 
 Action | People | Date Completed
 -- | -- | --
-Digital prototype | Mohammad | 10/30/22
 MapBackground | Mohammad | 11/06/22
 PlayerDesign | Martin | 11/07/22
 PlayScriptsMovementRb | Mohammad | 11/10/22
