@@ -17,7 +17,6 @@ Creating Website
 * Getting Feedback and Reviewing Changes
 * Fixing up errors
 * In Class Play Testing
-
 <html><body>
 <!--StartFragment--><div dir="ltr" style="margin-left:0pt;" align="center" id="docs-internal-guid-cb5f25fd-7fff-0357-821c-b2a87f48ef13">
 Action | People | Date Completed
