@@ -17,6 +17,19 @@ Creating Website
 * Getting Feedback and Reviewing Changes
 * Fixing up errors
 * In Class Play Testing
+<html><body>
+<!--StartFragment--><div dir="ltr" style="margin-left:0pt;" align="center" id="docs-internal-guid-cb5f25fd-7fff-0357-821c-b2a87f48ef13">
+Action | People | Date Completed
+-- | -- | --
+Stamina Bar UI | Mohammad | 11/30/22
+Sprintbar cooldown fixes | Mohammad | 12/3/22
+CoolDown Lantern | Mohammad | 11/30/22
+Updated tutorial | Mohammad | 12/3/22
+Updated Pause menu | Mohammad | 12/3/22
+
+</div><!--EndFragment-->
+</body>
+</html>
 Personal Testing excel
 [The Link To Our Feedback](https://docs.google.com/spreadsheets/d/1kDixldAPFwcWg6qYOiLp6_OurUhc-2bbtQRBFyhemEo/edit?usp=sharing "Link To feedback")
 ### Personal/In Class Final Play Testing Feedback
@@ -26,14 +39,6 @@ Personal Testing excel
 
 Action | People | Date Completed
 -- | -- | --
-Stamina Bar UI | Mohammad | 11/30/22
-Sprintbar cooldown fixes | Mohammad | 12/3/22
-CoolDown Lantern | Mohammad | 11/30/22
-Updated tutorial | Mohammad | 12/3/22
-Updated Pause menu | Mohammad | 12/3/22
-Stamina Bar UI | Mohammad | 11/30/22
-CoolDown Lantern | Mohammad | 11/30/22
-Credits Page | Mohammad | 12/1/22
 Fixing WebGL error | Mohammad | 11/22/22
 Refactor code to fix error | Mohammad | 11/22/22
 Fixed Enemy speed changer script | Mohammad | 11/23/22
@@ -42,6 +47,12 @@ Updated Radar | Mohammad | 11/23/22
 </div><!--EndFragment-->
 </body>
 </html>
+
+Stamina Bar UI | Mohammad | 11/30/22
+Sprintbar cooldown fixes | Mohammad | 12/3/22
+CoolDown Lantern | Mohammad | 11/30/22
+Updated tutorial | Mohammad | 12/3/22
+Updated Pause menu | Mohammad | 12/3/22
 
 ## 11/16/22 - 11/23/22
 We Really Focused on fixing our errors from the alpha and adding music to the game and SFX.
