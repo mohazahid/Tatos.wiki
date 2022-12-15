@@ -19,10 +19,10 @@ Sprintbar cooldown fixes | Mohammad | 12/3/22
 CoolDown Lantern | Mohammad | 11/30/22
 Updated tutorial | Mohammad | 12/3/22
 Updated Pause menu | Mohammad | 12/3/22
-
 </div><!--EndFragment-->
 </body>
 </html>
+
 ## 11/23/22 - 11/30/22
 * Final Play testing Personal
 * Getting Feedback and Reviewing Changes
