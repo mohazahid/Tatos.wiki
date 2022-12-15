@@ -14,9 +14,11 @@ Trailer Completed
 ## 11/02/22 - 11/09/22
 
 ## 10/26/22 - 11/02/22
-
+Tried to get a Flashlight working didnt do so great
+### Digital Prototype
+We didnt have enough to get any good feedback
 ## 10/19/22 - 10/26/22
-Created repository and unity project
-Started on the Prototype for Flashlight
+1. Created repository and unity project
+2. Started on the Prototype for Flashlight
 ## 10/12/2022 - 10/19/22
 Conceptual Prototype
