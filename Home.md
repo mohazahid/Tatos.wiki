@@ -97,8 +97,8 @@ Audio Control global | Mohammad | 11/20/22
 
 Action | People | Date Completed
 -- | -- | --
-MapBackground | Mohammad | 11/06/22
-PlayerDesign | Martin | 11/07/22
+MapBackground | Mohammad | 11/09/22
+PlayerDesign | Martin | 11/09/22
 PlayScriptsMovementRb | Mohammad | 11/10/22
 PlayerAnimationDesign | Mohammad | 11/10/22
 Enemy Sprite/Animation | Mohammad | 11/13/22
@@ -112,7 +112,9 @@ MenuSystem | Mohammad | 11/16/22
 </body>
 </html>
 ### Alpha Play Test Feedback
-
+* People Really liked our changes
+* They found the new lighting system really cool
+* They loved the animations on the player
 ## 11/02/22 - 11/09/22
 * Researched techniques and ways to create the game we Envisioned
 * Figured Out how to make the shadows we wanted to implement at the start of our concepting
