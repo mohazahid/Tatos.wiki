@@ -32,7 +32,11 @@ Updated Pause menu | Mohammad | 12/3/22
 Stamina Bar UI | Mohammad | 11/30/22
 CoolDown Lantern | Mohammad | 11/30/22
 Credits Page | Mohammad | 12/1/22
-
+Fixing WebGL error | Mohammad | 11/22/22
+Refactor code to fix error | Mohammad | 11/22/22
+Fixed Enemy speed changer script | Mohammad | 11/23/22
+SFX Audio to potato picking up. | Mohammad | 11/23/22
+Updated Radar | Mohammad | 11/23/22
 </div><!--EndFragment-->
 </body>
 </html>
@@ -61,23 +65,28 @@ Updated Radar | Mohammad | 11/23/22
 * Tile Map Revamp updated the entire game's design using tile maps and renderers
 * Figured out the basics to the AI pathing Project (credit given in references)
 * Figured out the basics to the AI pathing Project (credit given in references)
-### Alpha Play Test Feedback
 <html><body>
-<!--StartFragment--><div dir="ltr" style="margin-left:0pt;" align="center" id="docs-internal-guid-c39c304b-7fff-9987-e390-c6a2d42a80a6">
+<!--StartFragment--><div dir="ltr" style="margin-left:0pt;" align="center" id="docs-internal-guid-5d57d9f0-7fff-0ad9-b007-5c1fe6a4ab37">
 
-Sound Design | Martin/ Mohammad | 11/18/22
+Action | People | Date Completed
 -- | -- | --
-Fixed Wall colliders | Mohammad | 11/18/22
-MiniMap | Mohammad | 11/19/22
-Radar | Mohammad | 11/19/22
-Composite shadows fixed | Mohammad | 11/20/22
-Tutorial Page | Abhi/Mohammad | 11/20/22
-Pause Menu | Mohammad | 11/20/22
-Audio Control global | Mohammad | 11/20/22
+Digital prototype | Mohammad | 10/30/22
+MapBackground | Mohammad | 11/06/22
+PlayerDesign | Martin | 11/07/22
+PlayScriptsMovementRb | Mohammad | 11/10/22
+PlayerAnimationDesign | Mohammad | 11/10/22
+Enemy Sprite/Animation | Mohammad | 11/13/22
+Enemy Script(updated) | Mohammad | 11/16/22
+AstarPathing | Mohammad | 11/14/22
+TileMapSetup | Mohammad | 11/12/22
+MapDesign(Updated) | Mohammad/Abhi | 11/16/22
+MenuSystem | Mohammad | 11/16/22
 
 </div><!--EndFragment-->
 </body>
 </html>
+### Alpha Play Test Feedback
+
 ## 11/02/22 - 11/09/22
 * Researched techniques and ways to create the game we Envisioned
 * Figured Out how to make the shadows we wanted to implement at the start of our concepting
