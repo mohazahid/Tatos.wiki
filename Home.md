@@ -5,18 +5,13 @@
 * Setting up Dev Log in Wiki
 * Setting up Reference sheet
 
+
 Creating Website
 ## 11/30/22 - 12/07/22
 * Creating Website
 * Final Last Minute Changes
 * Trailer Completed
 * Bug Fixing
-
-## 11/23/22 - 11/30/22
-* Final Play testing Personal
-* Getting Feedback and Reviewing Changes
-* Fixing up errors
-* In Class Play Testing
 <html><body>
 <!--StartFragment--><div dir="ltr" style="margin-left:0pt;" align="center" id="docs-internal-guid-cb5f25fd-7fff-0357-821c-b2a87f48ef13">
 Action | People | Date Completed
@@ -30,10 +25,11 @@ Updated Pause menu | Mohammad | 12/3/22
 </div><!--EndFragment-->
 </body>
 </html>
-Personal Testing excel
-[The Link To Our Feedback](https://docs.google.com/spreadsheets/d/1kDixldAPFwcWg6qYOiLp6_OurUhc-2bbtQRBFyhemEo/edit?usp=sharing "Link To feedback")
-
-### Personal/In Class Final Play Testing Feedback
+## 11/23/22 - 11/30/22
+* Final Play testing Personal
+* Getting Feedback and Reviewing Changes
+* Fixing up errors
+* In Class Play Testing
 
 <html><body>
 <!--StartFragment--><div dir="ltr" style="margin-left:0pt;" align="center" id="docs-internal-guid-8b0432fb-7fff-2df8-d66f-ca861585c89e">
@@ -48,12 +44,11 @@ Updated Radar | Mohammad | 11/23/22
 </div><!--EndFragment-->
 </body>
 </html>
+Personal Testing excel
+[The Link To Our Feedback](https://docs.google.com/spreadsheets/d/1kDixldAPFwcWg6qYOiLp6_OurUhc-2bbtQRBFyhemEo/edit?usp=sharing "Link To feedback")
 
-Stamina Bar UI | Mohammad | 11/30/22
-Sprintbar cooldown fixes | Mohammad | 12/3/22
-CoolDown Lantern | Mohammad | 11/30/22
-Updated tutorial | Mohammad | 12/3/22
-Updated Pause menu | Mohammad | 12/3/22
+### Personal/In Class Final Play Testing Feedback
+
 
 ## 11/16/22 - 11/23/22
 We Really Focused on fixing our errors from the alpha and adding music to the game and SFX.
