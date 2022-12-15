@@ -14,7 +14,7 @@
 * Bug Fixing
 
 <html><body>
-<!--StartFragment--><div dir="ltr" style="margin-left:0pt;" align="center" id="docs-internal-guid-aee8d70a-7fff-5ff5-7507-46abfad3b8a8">
+<!--StartFragment--><div dir="ltr" style="margin-left:0pt;" align="Left" id="docs-internal-guid-aee8d70a-7fff-5ff5-7507-46abfad3b8a8">
 
 Action | People | Date Completed
 -- | -- | --
@@ -37,7 +37,7 @@ Updated Pause menu | Mohammad | 12/3/22
 * Postmortem done
 
 <html><body>
-<!--StartFragment--><div dir="ltr" style="margin-left:0pt;" align="center" id="docs-internal-guid-8b0432fb-7fff-2df8-d66f-ca861585c89e">
+<!--StartFragment--><div dir="ltr" style="margin-left:0pt;" align="Left" id="docs-internal-guid-8b0432fb-7fff-2df8-d66f-ca861585c89e">
 
 Action | People | Date Completed
 -- | -- | --
@@ -64,7 +64,7 @@ Personal Testing excel
 * We Added A radar because of the previous difficulty
 
 <html><body>
-<!--StartFragment--><div dir="ltr" style="margin-left:0pt;" align="center" id="docs-internal-guid-4f1b9635-7fff-d10f-ea9d-b27b2eba330c">
+<!--StartFragment--><div dir="ltr" style="margin-left:0pt;" align="Left" id="docs-internal-guid-4f1b9635-7fff-d10f-ea9d-b27b2eba330c">
 
 Action | People | Date Completed
 -- | -- | --
@@ -94,7 +94,7 @@ Audio Control global | Mohammad | 11/20/22
 * Figured out the basics to the AI pathing Project (credit given in references)
 * Figured out the basics to the AI pathing Project (credit given in references)
 <html><body>
-<!--StartFragment--><div dir="ltr" style="margin-left:0pt;" align="center" id="docs-internal-guid-5d57d9f0-7fff-0ad9-b007-5c1fe6a4ab37">
+<!--StartFragment--><div dir="ltr" style="margin-left:0pt;" align="Left" id="docs-internal-guid-5d57d9f0-7fff-0ad9-b007-5c1fe6a4ab37">
 
 Action | People | Date Completed
 -- | -- | --
