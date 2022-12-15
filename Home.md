@@ -1,14 +1,21 @@
 # Tatos Dev Log
 
-Final Changes to website
 ## 12/07/22 - Turn In
-1. Final Changes to website
-2. Setting up Dev Log in Wiki
+* Final Changes to website
+* Setting up Dev Log in Wiki
+* Setting up Reference sheet
 Creating Website
 ## 11/30/22 - 12/07/22
-Final Last Minute Changes
-Trailer Completed
+1. Creating Website
+2. Final Last Minute Changes
+3. Trailer Completed
+4. Bug Fixing
 ## 11/23/22 - 11/30/22
+1. Final Play testing Personal
+2. Getting Feedback and Reviewing Changes
+3. Fixing up errors
+4. In Class Play Testing
+# Final Play Testing
 
 ## 11/16/22 - 11/23/22
 
