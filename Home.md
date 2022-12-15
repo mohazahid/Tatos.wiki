@@ -21,9 +21,21 @@ Personal Testing excel
 [The Link To Our Feedback](https://docs.google.com/spreadsheets/d/1kDixldAPFwcWg6qYOiLp6_OurUhc-2bbtQRBFyhemEo/edit?usp=sharing "Link To feedback")
 ### Personal/In Class Final Play Testing Feedback
 * In class average 
-*
-*
-*
+<html><body>
+<!--StartFragment--><div dir="ltr" style="margin-left:0pt;" align="center" id="docs-internal-guid-98f78cce-7fff-2e22-48bd-19399a654a57">
+
+Fixing WebGL error | Mohammad | 11/22/22
+-- | -- | --
+Refactor code to fix error | Mohammad | 11/22/22
+Fixed Enemy speed changer script | Mohammad | 11/23/22
+SFX Audio to potato picking up. | Mohammad | 11/23/22
+Updated Radar | Mohammad | 11/23/22
+
+</div><!--EndFragment-->
+</body>
+</html>
+
+
 ## 11/16/22 - 11/23/22
 * Tile Map Revamp updated the entire game's design using tile maps and renderers
 * Found a great free asset that we are allowed to use to help start building our world even more after the alpha (credit given in references)
