@@ -29,3 +29,9 @@ Link: https://www.seekpng.com/ipng/u2q8y3i1t4q8t4w7_health-bar-health-bar-sprite
 
 ### Sound Effect from Pixbay licenses for each audio are in the unity project
 
+[a-dungeon-ambience-loop-79423-license.txt](https://github.com/mohazahid/Tatos/files/10234643/a-dungeon-ambience-loop-79423-license.txt)
+[ambience-farm-02wav-14806-license.txt](https://github.com/mohazahid/Tatos/files/10234644/ambience-farm-02wav-14806-license.txt)
+[man-scream-121085-license.txt](https://github.com/mohazahid/Tatos/files/10234648/man-scream-121085-license.txt)
+[scale-g6-89174-license.txt](https://github.com/mohazahid/Tatos/files/10234649/scale-g6-89174-license.txt)
+[A Word from CMA ! Please give your feedback !.txt](https://github.com/mohazahid/Tatos/files/10234650/A.Word.from.CMA.Please.give.your.feedback.txt)
+[christmas-silent-night-acoustic-indie-version-127052-license.txt](https://github.com/mohazahid/Tatos/files/10234651/christmas-silent-night-acoustic-indie-version-127052-license.txt)
