@@ -12,7 +12,7 @@
 * Bug Fixing
 
 <html><body>
-<!--StartFragment--><div dir="ltr" style="margin-left:0pt;" align="center" id="docs-internal-guid-cb5f25fd-7fff-0357-821c-b2a87f48ef13">
+<!--StartFragment--><div dir="ltr" style="margin-left:0pt;" align="center" id="docs-internal-guid-aee8d70a-7fff-5ff5-7507-46abfad3b8a8">
 Action | People | Date Completed
 -- | -- | --
 Stamina Bar UI | Mohammad | 11/30/22
@@ -20,9 +20,11 @@ Sprintbar cooldown fixes | Mohammad | 12/3/22
 CoolDown Lantern | Mohammad | 11/30/22
 Updated tutorial | Mohammad | 12/3/22
 Updated Pause menu | Mohammad | 12/3/22
+
 </div><!--EndFragment-->
 </body>
 </html>
+
 ## 11/23/22 - 11/30/22
 * Final Play testing Personal
 * Getting Feedback and Reviewing Changes
