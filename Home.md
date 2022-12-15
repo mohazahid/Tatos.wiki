@@ -148,3 +148,5 @@ Tried to get a Flashlight working, didn't do so great
 * Presented our Idea to the class
 * People liked the Idea
 * Average 4.29
+
+Next Page[(https://github.com/mohazahid/Tatos/wiki/References)]
