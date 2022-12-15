@@ -73,7 +73,7 @@ Personal Testing excel
 Action | People | Date Completed
 -- | -- | --
 Sound Design | Martin/ Mohammad | 11/18/22
-Fixed Wall colliders | Mohammad | 11/18/22
+Fixed Wall colliders | Abhi | 11/18/22
 MiniMap | Mohammad | 11/19/22
 Radar | Mohammad | 11/19/22
 Composite shadows fixed | Mohammad | 11/20/22
