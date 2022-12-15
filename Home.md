@@ -50,8 +50,9 @@ We Added A radar because of the previous difficulty
 <html><body>
 <!--StartFragment--><div dir="ltr" style="margin-left:0pt;" align="center" id="docs-internal-guid-4f1b9635-7fff-d10f-ea9d-b27b2eba330c">
 
-Sound Design | Martin/ Mohammad | 11/18/22
+Action | People | Date Completed
 -- | -- | --
+Sound Design | Martin/ Mohammad | 11/18/22
 Fixed Wall colliders | Mohammad | 11/18/22
 MiniMap | Mohammad | 11/19/22
 Radar | Mohammad | 11/19/22
