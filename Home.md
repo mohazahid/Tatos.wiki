@@ -30,7 +30,7 @@ Updated Pause menu | Mohammad | 12/3/22
 ### Final Play Testing
 * not much advice given as our play testers from the personal play test were very thorough
 Link To Testing FeedBack 18 more people giving feed back
-[The Link To Our Feedback] (https://docs.google.com/spreadsheets/d/1Ok6OL0ASLPoNpvparXpVH1xOGDPyM_LbO_ieeZwZ12M/edit#gid=1852748484 "Link To feedback")
+[The Link To Our Feedback](https://docs.google.com/spreadsheets/d/1Ok6OL0ASLPoNpvparXpVH1xOGDPyM_LbO_ieeZwZ12M/edit#gid=1852748484 "Link To feedback")
 ## 11/23/22 - 11/30/22
 * Final Play testing Personal
 * Getting Feedback and Reviewing Changes
