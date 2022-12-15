@@ -20,7 +20,27 @@ Creating Website
 Personal Testing excel
 [The Link To Our Feedback](https://docs.google.com/spreadsheets/d/1kDixldAPFwcWg6qYOiLp6_OurUhc-2bbtQRBFyhemEo/edit?usp=sharing "Link To feedback")
 ### Personal/In Class Final Play Testing Feedback
-* In class average 
+<html><body>
+<!--StartFragment--><div dir="ltr" style="margin-left:0pt;" align="center" id="docs-internal-guid-8b0432fb-7fff-2df8-d66f-ca861585c89e">
+
+Stamina Bar UI | Mohammad | 11/30/22
+-- | -- | --
+Sprintbar cooldown fixes | Mohammad | 12/3/22
+CoolDown Lantern | Mohammad | 11/30/22
+Updated tutorial | Mohammad | 12/3/22
+Updated Pause menu | Mohammad | 12/3/22
+Stamina Bar UI | Mohammad | 11/30/22
+CoolDown Lantern | Mohammad | 11/30/22
+Credits Page | Mohammad | 12/1/22
+
+</div><!--EndFragment-->
+</body>
+</html>
+
+## 11/16/22 - 11/23/22
+* Tile Map Revamp updated the entire game's design using tile maps and renderers
+* Found a great free asset that we are allowed to use to help start building our world even more after the alpha (credit given in references)
+### Beta Play Test Feedback
 <html><body>
 <!--StartFragment--><div dir="ltr" style="margin-left:0pt;" align="center" id="docs-internal-guid-98f78cce-7fff-2e22-48bd-19399a654a57">
 
@@ -34,12 +54,6 @@ Updated Radar | Mohammad | 11/23/22
 </div><!--EndFragment-->
 </body>
 </html>
-
-
-## 11/16/22 - 11/23/22
-* Tile Map Revamp updated the entire game's design using tile maps and renderers
-* Found a great free asset that we are allowed to use to help start building our world even more after the alpha (credit given in references)
-### Beta Play Test Feedback
 
 ## 11/09/22 - 11/16/22
 * Major Overhaul to the project began
