@@ -18,13 +18,12 @@ Creating Website
 * Fixing up errors
 * In Class Play Testing
 Personal Testing excel
-Link: https://docs.google.com/spreadsheets/d/1kDixldAPFwcWg6qYOiLp6_OurUhc-2bbtQRBFyhemEo/edit?usp=sharing
+[The Link To Our Feedback](https://docs.google.com/spreadsheets/d/1kDixldAPFwcWg6qYOiLp6_OurUhc-2bbtQRBFyhemEo/edit?usp=sharing "Link To feedback")
 ### Personal/In Class Final Play Testing Feedback
 * In class average 
 *
 *
 *
-[I'm an inline-style link with title](https://www.google.com "Google's Homepage")
 ## 11/16/22 - 11/23/22
 * Tile Map Revamp updated the entire game's design using tile maps and renderers
 * Found a great free asset that we are allowed to use to help start building our world even more after the alpha (credit given in references)
