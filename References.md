@@ -1,6 +1,6 @@
-#References For Outside Assets
+# References For Outside Assets
 ## TileMaps
-###For background and furniture:
+### For background and furniture:
 Free assets, 4 different images that are split into multiple sprites and used in a tile pallet.
 Link:
 https://cainos.itch.io/pixel-art-top-down-basic
